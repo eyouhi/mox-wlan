@@ -1,0 +1,11 @@
+[package]
+name = "mox-wlan"
+version = "0.1.0"
+edition = "2024"
+description = "AIC8800DC USB WiFi 驱动配套工具：终端界面、设备检测、USB 模式切换、安装诊断"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
+strip = true
